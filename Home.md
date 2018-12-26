@@ -16,7 +16,7 @@
     right-click on this shortcut -> Properties -> Change Icon -> Browse    and then select the "EventNotifier.ico" in images folder by navigating to the "EventNotifier" folder.
 5. Now move this shortcut to the desktop so that you can launch the app from desktop and see all the upcoming events.
 
-### Here is the ScreenShots
+### EventNotifer Application ScreenShots
 ![screenshot1](https://github.com/tejeshreddymeka/EventNotifier/blob/master/images/Screenshot%20(13).png)
 ![screenshot2](https://github.com/tejeshreddymeka/EventNotifier/blob/master/images/Screenshot%20(14).png)
 ![screenshot3](https://github.com/tejeshreddymeka/EventNotifier/blob/master/images/Screenshot%20(15).png)
@@ -25,3 +25,6 @@
 ![screenshot6](https://github.com/tejeshreddymeka/EventNotifier/blob/master/images/Screenshot%20(18).png)
 
 You can click on the links to open the webpage in browser.
+
+### Notification Screenshot
+![notificationpic](https://github.com/tejeshreddymeka/EventNotifier/blob/master/images/Screenshot%20(19).png)
