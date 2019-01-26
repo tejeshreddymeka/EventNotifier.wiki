@@ -8,6 +8,18 @@
 
 * This Application is tested on windows OS and written in python3.
 
+### Requirements:-
+  * windows os
+  * python-2.x   (You can install python-2.x from https://www.python.org/downloads/windows/ )
+  * python modules:
+      - requests
+      - beautifulsoup4
+      - pytz
+     > you can install python modules by opening cmd and navigating to the project directory and then enter the following command
+         pip install -r requirements.txt
+        
+ 
+
 ### Setting up files:-
 1. Create shortcut for "EventNotifierStartUp.vbs" file.
 2. Press win+R then enter shell:startup  and press ok.
