@@ -10,13 +10,14 @@
 
 ### Requirements:-
   * windows os
-  * python-2.x   (You can install python-2.x from https://www.python.org/downloads/windows/ )
+  * python-2.x  
+> You can install python-2.x from https://www.python.org/downloads/windows/ 
   * python modules:
       - requests
       - beautifulsoup4
       - pytz
-     > you can install python modules by opening cmd and navigating to the project directory and then enter the following command
-         pip install -r requirements.txt
+> you can install python modules by opening cmd and navigating to the project directory and then enter the following command
+         `pip install -r requirements.txt`
         
  
 
